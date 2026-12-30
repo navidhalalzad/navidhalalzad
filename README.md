@@ -1,92 +1,66 @@
 # Navid Halalzad
 
-**IT Infrastructure & Systems Engineer · Systems Administrator · Open-Source Developer**
+**IT Infrastructure & Systems Engineer · Technology Generalist · Open-Source Developer**
 
-I work hands-on across the IT stack: from physical infrastructure, structured cabling and surveillance systems to enterprise networking, servers, virtualization, storage, Linux operations, DevOps workflows and software development.
+I work across the full IT environment — from physical infrastructure, structured cabling and surveillance systems to networking, servers, virtualization, storage, Linux operations, DevOps and software development.
 
-My approach is practical and end-to-end: understand the environment, design a workable solution, deploy and integrate the components, troubleshoot issues, document the result, and keep improving it. I am particularly interested in making reliable systems work well on constrained and legacy hardware.
+My approach is hands-on and end-to-end: assess the environment, design a practical solution, deploy and integrate its components, troubleshoot, document and improve it. I am especially interested in reliable, maintainable systems and bringing modern capabilities to constrained or legacy hardware.
 
-## What I Work On
+## Areas of Work
 
-### Infrastructure, Hardware & Physical Systems
-- Server, workstation and IT equipment installation and maintenance
-- Structured cabling, racks and passive network infrastructure
-- Site connectivity and inter-building wireless links
-- IP camera, CCTV and NVR installation, configuration and network integration
-- Hardware diagnostics, troubleshooting and technical documentation
+| Area | Practical work and technologies |
+|---|---|
+| **IT Infrastructure & Hardware** | Server and workstation deployment, hardware diagnostics, racks, structured cabling, passive infrastructure and technical documentation |
+| **Networking** | TCP/IP, subnetting, VLANs, routing, switching, Cisco, MikroTik, wireless links, firewalls and network troubleshooting |
+| **Servers & Systems** | Windows Server, Active Directory, Linux, Debian, Ubuntu, SSH, systemd, service administration and maintenance |
+| **Virtualization** | VMware ESXi, vCenter, virtual machines, virtual networking, resource allocation and troubleshooting |
+| **Storage & Backup** | NAS, RAID, Veeam Backup & Replication, Samba, rsync, backup, restore, migration and data recovery |
+| **Security & Connectivity** | Network access control, secure remote access, VPN deployment, WireGuard and Xray |
+| **Surveillance Systems** | IP cameras, CCTV, NVR configuration, network integration and troubleshooting |
+| **DevOps & Software** | Linux operations, Bash, infrastructure automation, Git, Python, Django, Rust, REST APIs and backend development |
 
-### Networking & Connectivity
-- TCP/IP, subnetting, VLANs, routing and switching
-- Cisco and MikroTik configuration and troubleshooting
-- Wireless networking and point-to-point links
-- Firewall rules, network access control and segmentation
-- VPN deployment and administration, including WireGuard and Xray
-
-### Servers, Linux & Systems Administration
-- Windows Server deployment and administration
-- Linux server administration (Debian and Ubuntu)
-- Active Directory and domain environments
-- SSH, systemd, services, permissions and operational troubleshooting
-- Server maintenance, monitoring and backup operations
-
-### Virtualization, Storage & Backup
-- VMware ESXi and vCenter
-- Virtual machine deployment, resource allocation and virtual networking
-- NAS platforms, RAID and network file services
-- Veeam Backup & Replication
-- Backup, restore, migration and data-recovery workflows
-- Samba, rsync and Linux storage tools
-
-### DevOps & Software Development
-- Linux-based deployment and service operations
-- Bash scripting and infrastructure automation
-- Git and GitHub workflows
-- Python and Django
-- Rust and systems-software adaptation
-- Backend services, REST APIs and database integration
-
-> These sections describe areas in which I have practical experience and ongoing technical work. They are not a claim that I hold a professional certification in every listed technology.
+> This profile describes areas of practical work, technical interests and ongoing development. It does not imply a certification in every technology listed.
 
 ## Selected Projects
 
 ### [Rynas Legacy](https://github.com/navidhalalzad/rynas-legacy)
-Compatibility-focused work to adapt a lightweight NAS platform for legacy hardware. My work includes ARMv7 dependency and platform adaptations, building and deploying the software on a WD My Cloud Gen1, and documenting the results and remaining validation work.
+Compatibility-focused work to adapt a lightweight NAS platform for legacy hardware. My contributions include ARMv7 dependency and platform adaptations, building and deploying the software on a WD My Cloud Gen1, and documenting validation results.
 
 ### [WD My Cloud Gen1 — Debian 13](https://github.com/navidhalalzad/wdmycloud-gen1-debian)
-Work around deploying and operating Debian 13 on the first-generation WD My Cloud, including installation, recovery, system services and hardware-specific considerations.
+Work on deploying and operating Debian 13 on first-generation WD My Cloud hardware, including installation, recovery, system services and hardware-specific considerations.
 
-### [WD My Cloud Gen1 — Hardware Validation](https://github.com/navidhalzad/wdmycloud-gen1-debian13-hardware-validation)
-A practical hardware-validation record covering device investigation, backup and recovery, deployment, troubleshooting, service checks and technical evidence.
+### [WD My Cloud Gen1 — Hardware Validation](https://github.com/navidhalalzad/wdmycloud-gen1-debian13-hardware-validation)
+Practical hardware-validation records covering device investigation, backup and recovery, deployment, troubleshooting, service checks and technical evidence.
 
 ## Technologies & Tools
 
-| Area | Technologies and tools |
-|---|---|
-| Networking | Cisco, MikroTik, TCP/IP, VLAN, routing, switching, wireless |
-| Virtualization | VMware ESXi, vCenter |
-| Servers & OS | Windows Server, Linux, Debian, Ubuntu |
-| Storage & backup | NAS, RAID, Veeam, Samba, rsync |
-| Development | Python, Django, Rust, Bash, Git |
-| Connectivity | WireGuard, Xray, VPN |
-| Surveillance | IP cameras, CCTV, NVR |
-| Operations | SSH, systemd, service administration, deployment and troubleshooting |
+**Networking:** Cisco · MikroTik · TCP/IP · VLAN · Routing · Switching · Wireless
+
+**Virtualization:** VMware ESXi · vCenter
+
+**Systems:** Windows Server · Linux · Debian · Ubuntu · SSH · systemd
+
+**Storage & Backup:** NAS · RAID · Veeam · Samba · rsync
+
+**Development & Operations:** Python · Django · Rust · Bash · Git · DevOps practices
+
+**Connectivity & Surveillance:** WireGuard · Xray · VPN · IP Cameras · CCTV · NVR
 
 ## Current Focus
 
 - Rynas Legacy and compatibility for ARM-based NAS hardware
-- Linux systems and resource-efficient services
+- Linux systems, resource-efficient services and self-hosted platforms
 - NAS, storage, backup and recovery
-- Infrastructure operations and DevOps practices
-- Practical automation and maintainable tooling
+- Infrastructure operations, DevOps and practical automation
 - Exploring local, offline AI capabilities for NAS and business infrastructure
 
 ## Professional Development
 
-I continuously develop my skills through hands-on projects, technical study and structured training. As I complete relevant courses and earn certifications, I will list each credential here with its issuer, date and verification link.
+I continuously build my skills through hands-on projects, technical study and structured training. As I complete courses and earn certifications, I will add each credential with its issuer, date and verification link.
 
 ## Collaboration
 
-I welcome collaboration and knowledge exchange around Linux, networking, virtualization, infrastructure, storage, NAS platforms, legacy hardware and open-source software.
+I welcome collaboration and knowledge exchange around infrastructure engineering, networking, virtualization, Linux, storage, NAS platforms, legacy hardware and open-source software.
 
 ---
 
