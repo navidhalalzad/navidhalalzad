@@ -23,8 +23,8 @@ My approach is hands-on and end-to-end: assess the environment, design a practic
 
 ## Selected Projects
 
-### [Rynas Legacy](https://github.com/navidhalalzad/rynas-legacy)
-Compatibility-focused work to adapt a lightweight NAS platform for legacy hardware. My contributions include ARMv7 dependency and platform adaptations, building and deploying the software on a WD My Cloud Gen1, and documenting validation results.
+### [Rynas Legacy — ARMv7 Compatibility Work](https://github.com/navidhalalzad/rynas-legacy/tree/legacy/armv7-foundation)
+Compatibility-focused engineering on the Rynas platform for legacy ARMv7 hardware. My documented contribution includes dependency and source adaptations, the successful Rynas 0.9.111 ARMv7 hard-float cross-build, ARMHF package assembly and inspection, and initial deployment of the management stack on a WD My Cloud Gen1. See the [ARMv7 validation report](https://github.com/navidhalalzad/rynas-legacy/blob/legacy/armv7-foundation/docs/armv7/validation-report.md). The original Rynas project remains upstream at [rylos/rynas](https://github.com/rylos/rynas).
 
 ### [WD My Cloud Gen1 — Debian 13](https://github.com/navidhalalzad/wdmycloud-gen1-debian)
 Work on deploying and operating Debian 13 on first-generation WD My Cloud hardware, including installation, recovery, system services and hardware-specific considerations.
